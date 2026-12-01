@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+        }
+        .red{
+            background-color: greenyellow;
+            width: 100px;
+            height: 100px;
+            order: 2;
+        }
+        .green{
+            background: yellowgreen;
+            order: 3;
+        }
+        .blue{
+            background: steelblue;
+            order: 1;
+        }
+        .container div{
+            font-size: 5vw;
+            padding: .5em;
+            color: white;
+            flex: 1;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="red">
+            <div class="green">la</div>
+            <div class="blue">ls</div>
+        </div>
+        <div class="green">2</div>
+        <div class="blue">3</div>
+    </div>
+</body>
+</html>

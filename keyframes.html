@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            background-color: yellow;
+            border: 2px solid green;
+            animation-name: animation2;
+            animation-duration: 4s;
+            animation-delay: 3s;
+            animation-timing-function: ease-in-out;
+            /*animation: animation1 10s linear 2s;*/
+        }
+        /*@keyframes animation1{
+            from{
+            background-color: blue;
+            transform: translateX(0px);
+            }
+            to{
+                background-color: red;
+                transform: translateX(400px);
+            }
+
+        }*/
+        @keyframes animation2{
+            0%{
+                background-color: yellow;
+                transform: translateX(400px);
+            }
+            25%{
+                background-color: red;
+                transform: translateY(400px);
+            }
+            75%{
+                background-color: aqua;
+                transform: translateX(0px);
+            }
+            100%{
+                background-color: green;
+                transform: translateY(0px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>
